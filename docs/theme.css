@@ -150,6 +150,11 @@ div[class*="-swatches"] { font-family: var(--t-sans) !important; color: var(--t-
 .ocard.hl:hover, .ocard.hl:focus-visible { border-top: 5px solid var(--t-ink); }
 .ocard.hl svg { background: transparent; }   /* the small chart's own white ground would show as a box */
 .ocard.hl .oc-val { color: var(--t-accent-ink); }
+/* Nov. 28 (user: at 100% the cards were taller than wide): each card is a square, or a little taller where its hover box needs it;
+   the labels of a row get the same height and the chart takes the room left (c11, fit); less room under the chart than before (1.4rem) */
+.ocard.sq { aspect-ratio: 1 / 1; align-self: start; padding-bottom: 0.4rem; }
+.ocard.hl.sq { padding-bottom: 0.4rem; }
+.ocard.sq .oc-val { margin: 0.3rem 0 0.1rem; }
 /* the lines above the cards: what the dashboard is, and the note on the agencies counted */
 .ov-intro { font-family: var(--t-sans); color: var(--t-ink2); font-size: 0.95rem; line-height: 1.55; max-width: 62rem; margin: 0.2rem 0 0.9rem; }
 .ov-cover { margin: -0.4rem 0 1rem; }
